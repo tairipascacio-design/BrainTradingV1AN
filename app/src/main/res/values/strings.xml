@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TUG777 Foundry</string>
+    <string name="platform_subtitle">Autonomous Neural Learning &amp; Trading Intelligence</string>
+    <string name="status_warcore_isolated">WarCore Isolated · Independent Storage</string>
+    <string name="status_shadow_read_only">Read-Only Market Telemetry · No Order Execution</string>
+    <string name="action_open_menu">Open module menu</string>
+    <string name="action_close">Close</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_run">Execute</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_delete">Delete</string>
+    <string name="cd_hero_banner">TUG777 Foundry neural architecture visual</string>
+    <string name="cd_foundry_logo">TUG777 Foundry logo</string>
+</resources>

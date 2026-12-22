@@ -1,0 +1,6 @@
+{
+  "name": "TUG777 Foundry",
+  "description": "Autonomous Neural Learning & Trading Intelligence Platform with independent BPE tokenizer, Transformer training, live shadow lab, red-team audit, model registry, and versioned API gateway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
